@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>जनसम्पर्क पोर्टल — Press &amp; Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="topline"><div class="container topinner"><span data-ne="नेपाल सरकार" data-en="Government of Nepal">नेपाल सरकार</span><span data-ne="सूचना तथा सञ्चार मन्त्रालय" data-en="Ministry of Information and Communications">सूचना तथा सञ्चार मन्त्रालय</span><span class="topright"><button class="lang-toggle" id="langToggle">English</button>&nbsp;&nbsp;•&nbsp;&nbsp;<span data-ne="सम्पर्क" data-en="Contact">सम्पर्क</span></span></div></div>
+  <header class="header">
+    <div class="container navrow">
+      <a class="brand" href="#home" data-route="home"><div class="emblem">✦</div><div><strong>जनसम्पर्क<br>पोर्टल</strong><small>PUBLIC INFORMATION OFFICE</small></div></a>
+      <nav class="nav"><a href="#home" data-route="home" class="active" data-ne="गृहपृष्ठ" data-en="Home">गृहपृष्ठ</a><a href="#releases" data-route="releases" data-ne="प्रेस विज्ञप्ति" data-en="Press Releases">प्रेस विज्ञप्ति</a><a href="#letters" data-route="letters" data-ne="पत्रहरू" data-en="Letters">पत्रहरू</a><a href="#about" data-route="about" data-ne="हाम्रो बारेमा" data-en="About Us">हाम्रो बारेमा</a></nav>
+      <div class="account-wrap"><button class="login-btn" id="openAuth"><span data-ne="लग इन" data-en="Login">लग इन</span> <span>↗</span></button><button class="profile-btn hidden" id="profileBtn"><span class="avatar">DS</span><span id="profileName">Demo User</span><span>⌄</span></button><div class="profile-menu hidden" id="profileMenu"><b id="profileEmail">demo@janportal.gov.np</b><button id="logoutBtn" data-ne="लग आउट" data-en="Logout">लग आउट</button></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid"><div><div class="eyebrow"><span></span> आधिकारिक सूचना केन्द्र</div><h1>जनताको लागि<br><em>सत्य, स्पष्ट</em> सूचना।</h1><p>सरकारका आधिकारिक प्रेस विज्ञप्ति, निर्णय र सार्वजनिक पत्रहरू एउटै विश्वसनीय स्थानमा।</p><div class="hero-actions"><a class="primary" href="#releases" data-route="releases">सूचना हेर्नुहोस् <span>→</span></a><button class="text-btn" id="openAuth2">खाता बनाउनुहोस् <span>↗</span></button></div></div><div class="hero-note"><div class="seal">✦</div><div><strong>नेपाल सरकार</strong><small>सत्य र सेवाका लागि</small></div><div class="date">२०८१<br><span>मंसिर</span></div></div></div>
+    </section>
+
+    <section class="stats"><div class="container statsrow"><div><b>२४८</b><span>प्रेस विज्ञप्ति</span></div><div><b>१,२०५</b><span>सार्वजनिक पत्रहरू</span></div><div><b>७</b><span>सम्बन्धित निकाय</span></div><div class="updated">अन्तिम अद्यावधिक<br><b>आज, १०:३० बजे</b></div></div></section>
+
+    <section class="content container" id="releases"><div class="section-head"><div><div class="eyebrow"><span></span> पछिल्ला प्रकाशन</div><h2>प्रेस विज्ञप्ति र पत्रहरू</h2></div><a class="viewall" href="#releases">सबै हेर्नुहोस् <span>→</span></a></div>
+      <div class="toolbar"><div class="tabs"><button class="tab active" data-filter="all">सबै</button><button class="tab" data-filter="press">प्रेस विज्ञप्ति</button><button class="tab" data-filter="letter">पत्रहरू</button></div><label class="search">⌕ <input id="search" placeholder="खोज्नुहोस्..." /></label></div>
+      <div class="release-list" id="releaseList"></div>
+      <div class="more"><button class="outline" id="loadMore">थप प्रकाशनहरू हेर्नुहोस् <span>↓</span></button></div>
+    </section>
+
+    <section class="about" id="about"><div class="container aboutgrid"><div><div class="eyebrow"><span></span> हामी को हौं</div><h2>सूचना पाउनु<br><em>तपाईंको अधिकार हो।</em></h2></div><div><p>जनसम्पर्क पोर्टल नेपाल सरकारका आधिकारिक सूचना, प्रेस विज्ञप्ति र सार्वजनिक पत्रहरू सरल र पहुँचयोग्य रूपमा प्रस्तुत गर्ने डिजिटल सेवा हो।</p><a class="text-btn" href="#about">थप जानकारी <span>→</span></a></div></div></section>
+  </main>
+
+  <footer><div class="container footerrow"><div class="brand mini"><div class="emblem">✦</div><strong>जनसम्पर्क पोर्टल</strong></div><span>© २०८१ नेपाल सरकार · सबै अधिकार सुरक्षित</span><span>गोपनीयता&nbsp;&nbsp; सहायता&nbsp;&nbsp; सम्पर्क</span></div></footer>
+
+  <div class="modal-backdrop" id="authModal"><div class="modal"><div class="modal-top"><div class="emblem">✦</div><div><b id="authTitle">स्वागत छ</b><span id="authSub">आफ्नो खाता मार्फत जारी राख्नुहोस्</span></div></div><div class="auth-tabs"><button class="active" data-auth="login">लग इन</button><button data-auth="register">दर्ता गर्नुहोस्</button></div><form id="authForm"><label>इमेल ठेगाना<input id="emailInput" type="email" placeholder="name@example.com" required></label><label id="nameField" class="hidden">पूरा नाम<input type="text" placeholder="तपाईंको नाम"></label><label>पासवर्ड<input id="passwordInput" type="password" placeholder="••••••••" required></label><button class="primary wide" type="submit">जारी राख्नुहोस् <span>→</span></button></form><div class="demo-credentials"><b>Demo login</b><br>Email: <code>demo@janportal.gov.np</code><br>Password: <code>nepali123</code></div><p class="form-note">यो डेमो फ्रन्टएन्ड हो — कुनै वास्तविक डाटा पठाइँदैन।</p></div></div>
+  <div class="toast" id="toast">तपाईं सफलतापूर्वक लग इन हुनुभयो।</div>
+  <script src="app.js"></script>
+</body>
+</html>
